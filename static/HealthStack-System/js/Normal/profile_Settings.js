@@ -97,7 +97,10 @@ Version      : 1.0
 					'</div>' +
 				'</div>' +
 			'</div>' +
-			'<div class="col-12 col-md-2 col-lg-1"><label class="d-md-block d-sm-none d-none">&nbsp;</label><a href="#" class="btn btn-danger trash"><i class="far fa-trash-alt"></i></a></div>' +
+			'<div class="col-12 col-md-2 col-lg-1">' +
+				'<label class="d-md-block d-sm-none d-none">&nbsp;</label>' +
+				'<a href="#" class="btn btn-danger trash"><i class="far fa-trash-alt"></i></a>' +
+			'</div>' +
 		'</div>';
 		
         $(".experience-info").append(experiencecontent);
