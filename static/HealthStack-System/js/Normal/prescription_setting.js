@@ -77,7 +77,7 @@ Version      : 1.0
 		var testcontent = '<div class="row form-row test-cont">' +
 			'<div class="col-12 col-md-10 col-lg-11">' +
 				'<div class="row form-row">' +
-					'<div class="col-12 col-md-6 col-lg-6">' +
+					'<div class="col-12 col-md-5 col-lg-5">' +
 						'<div class="form-group">' +
 							'<label>Test Name</label>' +
 							'<input type="text" name="test_name" class="form-control">' +
@@ -87,6 +87,12 @@ Version      : 1.0
 						'<div class="form-group">' +
 							'<label>Description</label>' +
 							'<input type="text" name="description" class="form-control">' +
+						'</div>' +
+					'</div>' +
+					'<div class="col-12 col-md-1 col-lg-1">' +
+						'<div class="form-group">' +
+							'<label>ID</label>' +
+							'<input type="number" name="id" class="form-control">' +
 						'</div>' +
 					'</div>' +
 					
